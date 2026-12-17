@@ -1,0 +1,16 @@
+[project]
+name = "minigpt"
+version = "0.1.0"
+description = "A minimal from-scratch GPT with RoPE and byte-level BPE in PyTorch"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Lizyoko" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "einops>=0.8.2",
+    "numpy>=2.5.5",
+    "rich>=15.0.0",
+    "torch>=2.15.0",
+]
